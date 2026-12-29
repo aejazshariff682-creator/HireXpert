@@ -33,7 +33,10 @@ HireXpert is a web-based recruitment platform designed to simplify and automate 
 
 ## Team
 
-Four-member capstone project team.
+Pavan BM
+Kruthik P
+Aejaz
+Kishan HV
 
 ## Project Status
 
