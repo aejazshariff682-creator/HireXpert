@@ -6,3 +6,6 @@ python-multipart
 python-dotenv
 PyJWT
 bcrypt
+scikit-learn
+pypdf
+python-docx
